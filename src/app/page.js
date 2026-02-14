@@ -9,12 +9,12 @@ const WISHES = [
   { emoji: "💕", text: "Hello em yêu của anh. Hôm nay là ngày 14/02 là ngày valentine, ngày tình yêu của chúng mình. Hí hí" },
   { emoji: "💖", text: "Từ khi anh được ở bên em anh cảm thấy vui lắm ạ. Với anh ngày nào cũng là ngày hạnh phúc của chúng mình hết luôn ạ 💗" },
   { emoji: "🌸", text: "Anh mong chúng mình sẽ mãi yêu nhau như thế này, cùng nhau ở bên nhau thật lâu, yêu nhau thiệt nhiều luôn ạ" },
-  { emoji: "✨", text: "Chúng mình đã trải qua cùng nhau nhiều chuyện vui buồn, nhưng cuối cùng chúng mình vẫn ở bên nhau nòoooo. Anh cảm thấy trân trọng tình yêu của chúng mình lắm ạ" },
-  { emoji: "💝", text: "Vì thế đối với anh em quan trọng lắm ạ. Em hông chỉ là người yêu của anh mà em còn là người đồng hành cùng anh, người anh muốn bên cạnh thật lâu ạ" },
+  { emoji: "✨", text: "Chúng mình đã trải qua cùng nhau nhiều chuyện vui buồn, nhưng cuối cùng anh mong chúng mình vẫn ở bên nhau nòoooo. Anh cảm thấy trân trọng tình yêu của chúng mình lắm ạ" },
+  { emoji: "💝", text: "Đối với anh em quan trọng lắm ạ. Em hông chỉ là người yêu của anh mà em còn là người đồng hành cùng anh, người anh muốn bên cạnh thật lâu ạ" },
   { emoji: "🎀", text: "Anh chúc chúng ta sẽ có những ngày thật ấm áp bên nhau, nhiều niềm vui và chúng mình sẽ luôn yêu nhau thật nhiều" },
-  { emoji: "💐", text: "Đây là chậu hoa tình yêu của Quý Minh và Hồng Huệ đoáaa!!!" },
-  { emoji: "🥰", text: "Anh chúc em yêu của anh ngày càng xinh đẹp, ngày càng rạng ngời và anh chúc chúng ta mọi việc sẽ luôn thuận lợi bên nhau, và may mắn sẽ đến với chúng ta thật nhiều ạaa." },
-  { emoji: "", text: "Hồng Huệ ơi!!! Anh yêu em nhiều lắm" },
+  { emoji: "💐", text: "Anh chúc Hồng Huệ của anh luôn khoẻ luôn vui tươi và luôn gặp được những điều may mắn nhóoo. Và anh ước anh sẽ được cùng em tận hưởng những điều đó nhóoo!!!" },
+  { emoji: "🥰", text: "Anh chúc em yêu của anh ngày càng xinh đẹp, ngày càng rạng ngời và anh chúc chúng ta mọi việc sẽ luôn thuận lợi bên nhau, và may mắn sẽ đến với chúng ta thật nhiều ạaa. Em sẽ được luôn ở bên những người em yêu và đặc biệt là anh nòooooo hí hí" },
+  { emoji: "", text: "Hồng Huệ ơi!!! Anh yêu em nhiều lắm <3" },
 ];
 
 /* ─── Flower positions on the tree (mapped from SVG branch endpoints) ─── */
