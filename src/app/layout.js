@@ -1,8 +1,7 @@
 import "./globals.css";
 
 export const metadata = {
-  title: "Chậu Hoa Valentine 🌸 - Lời Chúc Yêu Thương",
-  description: "Chậu hoa đào Valentine với những lời chúc yêu thương. Bấm vào mỗi bông hoa để nhận lời chúc riêng!",
+  title: "Chậu Hoa Tình Yêu Của Quý Minh Dành Choa Hồng Huệ ><",
 };
 
 export default function RootLayout({ children }) {
